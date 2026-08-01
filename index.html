@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Nischith S Jain — Data Analytics Apprenticeship Applicant. BMS College of Engineering student with hands-on experience in SQL, Python, data cleaning, and ML/data pipelines for real hardware startups.">
+  <meta name="keywords" content="Nischith S Jain, Data Analytics, Data Analyst Portfolio, SQL, Python, pandas, Google Workspace, BMSCE, FlowLock, Agri-Fuel Gauge">
+  <meta name="author" content="Nischith S Jain">
+  <title>Nischith S Jain | Data Analytics Apprenticeship Portfolio</title>
+  
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- CSS Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-name">Nischith S Jain</span>
+        <span class="brand-sub">Data Analytics</span>
+      </a>
+      
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="copy-email-btn" class="btn btn-secondary btn-sm" aria-label="Copy email address">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 2 0 1 1 0-4h1"></path>
+            <path d="M5 9H4a2 2 2 0 1 1 0-4h12a2 2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span>Copy Email</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          <span>Google Data Analytics Apprenticeship Candidate</span>
+        </div>
+        
+        <h1 class="hero-title">Nischith S Jain</h1>
+        
+        <p class="hero-tagline">Turning raw data into actionable insight.</p>
+        
+        <p class="hero-bio-short">
+          Engineering student at BMS College of Engineering (Expected May 2027) with hands-on experience across the full data lifecycle — from SQL-based query analysis to building analytics pipelines for real hardware startups.
+        </p>
+
+        <!-- Quick Contacts Bar -->
+        <div class="hero-contacts">
+          <a href="mailto:nischithsjain14@gmail.com" class="contact-pill" title="Email Nischith">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <span>nischithsjain14@gmail.com</span>
+          </a>
+          <a href="https://github.com/Nsj14" target="_blank" rel="noopener noreferrer" class="contact-pill" title="GitHub Profile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            <span>github.com/Nsj14</span>
+          </a>
+          <a href="https://www.linkedin.com/in/nischith-s-jain-1a24b431b/" target="_blank" rel="noopener noreferrer" class="contact-pill" title="LinkedIn Profile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            <span>linkedin.com/in/nischith-s-jain</span>
+          </a>
+          <span class="contact-pill location-pill">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>Bengaluru, Karnataka</span>
+          </span>
+        </div>
+
+        <!-- Recruiter Key Highlights -->
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <span class="metric-val">SQL & Python</span>
+            <span class="metric-lbl">Core Analytics & Data Cleaning</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">2 Hardware Startups</span>
+            <span class="metric-lbl">Co-Founder & Analytics Lead</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">365-Day Datasets</span>
+            <span class="metric-lbl">Time-Series & Sensor Analytics</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">B.E. Student</span>
+            <span class="metric-lbl">BMSCE Bengaluru (Expected 2027)</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-card">
+          <p class="about-text">
+            I am an Electronics and Communication Engineering student at BMS College of Engineering with hands-on experience turning raw data into actionable insight — from SQL-based query analysis to building analytics pipelines for hardware and hackathon projects.
+          </p>
+          <p class="about-text">
+            As co-founder of two real hardware/IoT startups (FlowLock and Agri-Fuel Gauge), I designed the analytics layer generating and processing 365 days of continuous session and field sensor data, applying rigorous cleaning, aggregation, and anomaly detection.
+          </p>
+          <p class="about-text">
+            I apply critical thinking to identify patterns and anomalies before they become costly, working comfortably across Python (pandas), SQL, spreadsheet analysis, and Google Workspace tools. I am seeking the Google Data Analytics Apprenticeship to build production-grade data analysis skills within a Google team.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section bg-alt">
+      <div class="container">
+        <h2 class="section-title">Skills & Capabilities</h2>
+        <p class="section-subtitle">Core technical competencies and tools focused on data analysis, pipeline engineering, and problem solving.</p>
+        
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3 class="category-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M21 5c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M21 5v14c0 1.66-4 3-9 3s-9-1.34-9-3V5"></path></svg>
+              Data & Analysis
+            </h3>
+            <div class="pill-group">
+              <span class="pill pill-primary">SQL (Query Writing)</span>
+              <span class="pill pill-primary">SQL Optimization</span>
+              <span class="pill pill-primary">Python (pandas)</span>
+              <span class="pill">Spreadsheet Analysis</span>
+              <span class="pill">Data Cleaning</span>
+              <span class="pill">Pattern & Anomaly Identification</span>
+              <span class="pill">Exploratory Data Analysis (EDA)</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="category-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"></path><path d="M12 20V4"></path><path d="M6 20v-6"></path></svg>
+              ML & Data Modeling
+            </h3>
+            <div class="pill-group">
+              <span class="pill pill-primary">Scikit-learn</span>
+              <span class="pill">Time-Series Analysis</span>
+              <span class="pill">Classification Models</span>
+              <span class="pill">Reinforcement Learning (RL)</span>
+              <span class="pill">Feature Engineering</span>
+              <span class="pill">Precision / Recall Evaluation</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="category-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              Tools & Platforms
+            </h3>
+            <div class="pill-group">
+              <span class="pill pill-google">Google Workspace (Docs, Sheets, Gmail, Chrome)</span>
+              <span class="pill">Git / GitHub</span>
+              <span class="pill">Jupyter Notebooks</span>
+              <span class="pill">HuggingFace Spaces</span>
+              <span class="pill">FastAPI</span>
+              <span class="pill">C / C++</span>
+              <span class="pill">Xilinx Vivado</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="category-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              Core Strengths
+            </h3>
+            <div class="pill-group">
+              <span class="pill">Independent Problem Solving</span>
+              <span class="pill">Team Collaboration</span>
+              <span class="pill">Navigating Ambiguous Tasks</span>
+              <span class="pill">Technical Documentation</span>
+              <span class="pill">Plain-Language Reporting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">Hands-on SQL optimization, machine learning models, and data pipelines.</p>
+
+        <div class="projects-grid">
+          
+          <!-- Card 1: SQL Query Optimizer -->
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-type">Deployed Model & ML Environment</span>
+              <h3 class="project-title">SQL Query Optimizer</h3>
+              <p class="project-sub">Reinforcement Learning Environment (Deployed on HuggingFace)</p>
+            </div>
+            <p class="project-desc">
+              Built a reinforcement-learning environment that models SQL query optimization as a sequential decision problem, requiring deep hands-on engagement with SQL query structure, execution plans, and performance trade-offs. Deployed on HuggingFace Spaces for public use with self-serve documentation.
+            </p>
+            <div class="project-tech">
+              <span class="tech-pill">SQL</span>
+              <span class="tech-pill">Query Optimization</span>
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">RL Design</span>
+              <span class="tech-pill">HuggingFace Spaces</span>
+            </div>
+            <div class="project-links">
+              <a href="https://huggingface.co/spaces" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                <span>HuggingFace Demo</span>
+              </a>
+              <a href="https://github.com/Nsj14" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>Code Repository</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2: Soil Nutrient Depletion Prediction Model -->
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-type">In Progress • Agri-Fuel Gauge</span>
+              <h3 class="project-title">Soil Nutrient Depletion Prediction Model</h3>
+              <p class="project-sub">Time-Series ML on Sensor Data</p>
+            </div>
+            <p class="project-desc">
+              Building a full data pipeline from raw Modbus NPK sensor output to a clean, model-ready time-series dataset. Applying regression and simple neural networks in scikit-learn to predict soil nutrient depletion trends ahead of raw sensor readings.
+            </p>
+            <div class="project-tech">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">pandas</span>
+              <span class="tech-pill">scikit-learn</span>
+              <span class="tech-pill">Modbus Data Pipeline</span>
+              <span class="tech-pill">Time-Series Analysis</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nsj14" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GitHub Repository</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3: FlowLock Session Analytics -->
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-type">In Progress • FlowLock</span>
+              <h3 class="project-title">FlowLock Session Analytics & Distraction Classifier</h3>
+              <p class="project-sub">ML Classification on 365-Day Session Data</p>
+            </div>
+            <p class="project-desc">
+              Developing a classification model on FlowLock’s 365-day session dataset to flag distraction patterns from usage features, shifting the platform from rule-based to ML detection. Covering data cleaning, EDA with visualizations, feature engineering, and precision/recall evaluation.
+            </p>
+            <div class="project-tech">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">pandas</span>
+              <span class="tech-pill">scikit-learn</span>
+              <span class="tech-pill">Data Visualization</span>
+              <span class="tech-pill">Classification</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nsj14" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GitHub Repository</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4: Hardware Engineering Project -->
+          <article class="project-card project-card-subtle">
+            <div class="project-header">
+              <span class="project-type">Hardware Validation & Data Testing</span>
+              <h3 class="project-title">UART Protocol Implementation in Verilog</h3>
+              <p class="project-sub">Data Integrity & Self-Checking Testbench</p>
+            </div>
+            <p class="project-desc">
+              Engineered a full-duplex UART transceiver and validated it with a self-checking testbench, achieving a 100% byte-level pass rate across exhaustive baud-rate and parity test combinations — demonstrating structured test design and validation at scale.
+            </p>
+            <div class="project-tech">
+              <span class="tech-pill">Verilog HDL</span>
+              <span class="tech-pill">SystemVerilog Testbenches</span>
+              <span class="tech-pill">Data Integrity Validation</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nsj14/UARTProtocol-Implementation-in-Verilog" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>View Repository</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="section bg-alt">
+      <div class="container">
+        <h2 class="section-title">Co-Founder Experience</h2>
+        <p class="section-subtitle">Applying data analytics and software engineering in early-stage startups.</p>
+
+        <div class="timeline">
+          
+          <!-- Role 1: FlowLock -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="role-header">
+                <div>
+                  <h3 class="role-title">Co-Founder & Hardware-Software Engineer</h3>
+                  <span class="company-name">FlowLock (AI+IoT Startup)</span>
+                </div>
+                <span class="role-date">Nov 2025 – Present</span>
+              </div>
+              <ul class="role-bullets">
+                <li>
+                  Designed the analytics layer of an AI+IoT productivity platform, generating and processing 365 days of continuous session data to power real-time distraction detection — the kind of longitudinal dataset requiring careful cleaning, aggregation, and anomaly checks before usability.
+                </li>
+                <li>
+                  Built a Python REST API backend for Bosch's DfM Analysis hackathon that ingested and transformed manufacturing part data end-to-end (STEP-to-GLB pipeline), using an LLM to turn structured analysis output into readable defect reports for non-technical stakeholders.
+                </li>
+                <li>
+                  Regularly translate technical/engineering findings into plain-language summaries for teammates and non-technical audiences — directly applicable to Google's documentation and knowledge-sharing expectations.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 2: Agri-Fuel Gauge -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="role-header">
+                <div>
+                  <h3 class="role-title">Co-Founder & Hardware-Software Engineer</h3>
+                  <span class="company-name">Agri-Fuel Gauge (AgriTech Startup)</span>
+                </div>
+                <span class="role-date">2026 – Present</span>
+              </div>
+              <ul class="role-bullets">
+                <li>
+                  Co-designing a low-cost, offline handheld device that tracks soil nutrient depletion for smallholder farmers, replacing expensive lab testing with a simple field-readable gauge.
+                </li>
+                <li>
+                  Architected the sensing pipeline around an RS485 Modbus NPK probe and ESP32 microcontroller, parsing raw Modbus register data into Nitrogen/Phosphorus/Potassium readings (mg/kg) alongside ambient temperature and humidity.
+                </li>
+                <li>
+                  Designed the device's local data-logging approach (365 days of continuous field data) to support season-over-season depletion-trend analysis rather than one-off absolute readings.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Education & Certifications</h2>
+        
+        <div class="edu-grid">
+          
+          <!-- Education Card -->
+          <div class="edu-card">
+            <div class="edu-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            </div>
+            <div>
+              <span class="edu-degree">B.E. Electronics and Communication Engineering</span>
+              <h3 class="edu-school">BMS College of Engineering, Bengaluru</h3>
+              <p class="edu-period">2023 – Expected May 2027</p>
+            </div>
+          </div>
+
+          <!-- Certifications & Awards Card -->
+          <div class="edu-card">
+            <div class="edu-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+            </div>
+            <div>
+              <h3 class="edu-school" style="margin-top:0;">Certifications & Achievements</h3>
+              <ul class="cert-list">
+                <li><strong>IBM Cloud Tools and AI Skills Build Program</strong> — Certificate of Completion</li>
+                <li><strong>Network Security (NPTEL)</strong> — 12-week course certification</li>
+                <li><strong>Verilog HDL</strong> — VLSI Hardware Design Comprehensive</li>
+                <li><strong>1st Place Winner</strong> — Anvaya Startup Pitching Competition</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section bg-alt">
+      <div class="container text-center">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-lead">
+          I am actively seeking the <strong>Google Data Analytics Apprenticeship</strong> opportunity. Feel free to reach out via email or connect on LinkedIn and GitHub.
+        </p>
+
+        <div class="contact-box">
+          <div class="contact-box-item">
+            <span class="contact-lbl">Direct Email</span>
+            <a href="mailto:nischithsjain14@gmail.com" class="contact-val">nischithsjain14@gmail.com</a>
+          </div>
+          <div class="contact-box-item">
+            <span class="contact-lbl">Phone</span>
+            <span class="contact-val">+91 94830 35204</span>
+          </div>
+          <div class="contact-box-item">
+            <span class="contact-lbl">Location</span>
+            <span class="contact-val">Bengaluru, Karnataka, India</span>
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <button id="copy-email-btn-footer" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 2 0 1 1 0-4h1"></path><path d="M5 9H4a2 2 2 0 1 1 0-4h12a2 2 0 0 1 2 2v1"></path></svg>
+            <span>Copy Email Address</span>
+          </button>
+          <a href="https://github.com/Nsj14" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            <span>GitHub Profile</span>
+          </a>
+          <a href="https://www.linkedin.com/in/nischith-s-jain-1a24b431b/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            <span>LinkedIn Profile</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Nischith S Jain • Built for Data Analytics Apprenticeship</p>
+      <div class="footer-links">
+        <a href="#hero">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
